@@ -4,6 +4,7 @@ import { EB_Garamond } from "next/font/google";
 import { DM_Sans } from "next/font/google"; 
 import localFont from 'next/font/local'
 import { Nav } from '@/components/PostCard/Shared'
+import { DEFINITION, OG_IMAGE } from "@/lib/seo";
 import "./globals.css";
 
 
@@ -40,8 +41,32 @@ const appleFont = localFont({
 })
 
 export const metadata: Metadata = {
-  title: "immi",
-  description: "immi is here.",
+  metadataBase: new URL("https://immi.community"),
+  title: {
+    default: "immi — Connection over Consumption",
+    template: "%s · immi",
+  },
+  description: DEFINITION,
+  applicationName: "immi",
+  openGraph: {
+    type: "website",
+    siteName: "immi",
+    locale: "en_US",
+    url: "/",
+    title: "immi — Connection over Consumption",
+    description: DEFINITION,
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "immi — Connection over Consumption",
+    description: DEFINITION,
+    images: [OG_IMAGE.url],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 // viewportFit: 'cover' lets page content paint under the iPhone dynamic

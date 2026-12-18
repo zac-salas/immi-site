@@ -116,7 +116,7 @@ export function Nav() {
         <div style={{ display: 'flex', alignItems: 'center', gap: 24 }}>
           {/* Download CTA */}
           <a
-            href="https://links.immi.community/invite/VbM49C1iFSMfvqzowoxtRRYrrSk2"
+            href="https://apps.apple.com/us/app/immi/id6748417209"
             target="_blank" rel="noreferrer"
             style={{
               display: 'inline-flex', alignItems: 'center',
@@ -211,9 +211,9 @@ export function Footer() {
         listStyle: 'none', margin: 0, padding: 0,
       }}>
         {[
-          { label: 'terms of use',         href: 'https://www.immi.community/legal/terms-of-use' },
-          { label: 'community guidelines', href: 'https://www.immi.community/legal/community-guidelines' },
-          { label: 'privacy policy',       href: 'https://www.immi.community/legal/privacy-policy' },
+          { label: 'terms of use',         href: '/legal/terms-of-use' },
+          { label: 'community guidelines', href: '/legal/community-guidelines' },
+          { label: 'privacy policy',       href: '/legal/privacy-policy' },
           { label: 'contact',              href: 'mailto:admin@immi.community' },
         ].map(({ label, href }) => (
           <li key={label}>
@@ -238,7 +238,7 @@ export function Footer() {
 
 export function StoreBtn({ store, light = false }: { store: 'ios' | 'android'; light?: boolean }) {
   const href  = store === 'ios'
-    ? 'https://links.immi.community/invite/VbM49C1iFSMfvqzowoxtRRYrrSk2'
+    ? 'https://apps.apple.com/us/app/immi/id6748417209'
     : 'https://play.google.com/store/apps/details?id=com.suryamoney.immiapp'
   const label = store === 'ios' ? 'Download on the' : 'Get it on'
   const name  = store === 'ios' ? 'App Store'        : 'Google Play'

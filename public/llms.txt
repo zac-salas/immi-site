@@ -1,0 +1,34 @@
+# immi
+
+> immi is a free, privacy-first social app for iOS and Android that lets you send postcard-style updates to close friends and family, with no public feed, no algorithm, and no scrolling.
+
+immi is for close friends and family. Connection over Consumption. No feed. No scroll. Just friends. Stay in the Loop, Not on the Screen.
+
+## What immi is not
+
+- Not a public social network. There is no public feed.
+- Not ranked by an algorithm. There is no algorithm.
+- Not an endless scroll. There is no scrolling.
+- Not a paid download. immi is free on iOS and Android.
+
+## Apps
+
+- [App Store](https://apps.apple.com/us/app/immi/id6748417209)
+- [Google Play](https://play.google.com/store/apps/details?id=com.suryamoney.immiapp)
+
+## Contact
+
+- Email: admin@immi.community
+- [LinkedIn](https://www.linkedin.com/company/immisocial)
+
+## Pages
+
+- [Home](https://immi.community/): Connection over Consumption
+- [About](https://immi.community/about)
+- [Create](https://immi.community/create): make a postcard-style update
+- [App](https://immi.community/app): download immi for iOS and Android
+- [Terms of Use](https://immi.community/legal/terms-of-use) (effective 11/01/25)
+- [Privacy Policy](https://immi.community/legal/privacy-policy) (effective 11/01/25)
+- [Community Guidelines](https://immi.community/legal/community-guidelines)
+
+Links under https://immi.community/cards/ are private postcards shared with one recipient. They are not public pages and should not be indexed or quoted.
